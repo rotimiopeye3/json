@@ -1,0 +1,6 @@
+{
+  "name": "UI-2-JSON",
+  "description": "Convert UI screenshots and designs into highly detailed structured JSON for AI reconstruction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
